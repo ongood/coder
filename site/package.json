@@ -109,7 +109,7 @@
 		"recharts": "2.15.4",
 		"remark-gfm": "4.0.1",
 		"resize-observer-polyfill": "1.5.1",
-		"semver": "7.7.3",
+		"semver": "7.8.6",
 		"tailwind-merge": "2.6.0",
 		"tailwindcss-animate": "1.0.7",
 		"tzdata": "1.0.46",
@@ -151,7 +151,7 @@
 		"@types/react-syntax-highlighter": "15.5.13",
 		"@types/react-virtualized-auto-sizer": "1.0.8",
 		"@types/react-window": "1.8.8",
-		"@types/semver": "7.7.1",
+		"@types/semver": "7.8.0",
 		"@types/ssh2": "1.15.5",
 		"@types/ua-parser-js": "0.7.36",
 		"@types/uuid": "9.0.2",
@@ -191,7 +191,7 @@
 	],
 	"resolutions": {
 		"optionator": "0.9.3",
-		"semver": "7.7.3"
+		"semver": "7.8.6"
 	},
 	"engines": {
 		"pnpm": ">=10.0.0 <11.0.0",
